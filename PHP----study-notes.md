@@ -1,0 +1,1 @@
+1. [三种方法查看MySQL数据库的版本](http://www.cnblogs.com/kzwrcom/p/6014544.html) && 

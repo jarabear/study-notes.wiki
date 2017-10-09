@@ -1,1 +1,2 @@
-1. [三种方法查看MySQL数据库的版本](http://www.cnblogs.com/kzwrcom/p/6014544.html) && 
+1. [三种方法查看MySQL数据库的版本](http://www.cnblogs.com/kzwrcom/p/6014544.html) && [xampp apache start failed may due to a blocked port](http://jingyan.baidu.com/article/ad310e80fbf7fc1848f49e4d.html), u can use the Netstat in the xampp control panel to check the port-using details. 
+2. 

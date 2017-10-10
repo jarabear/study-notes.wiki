@@ -9,7 +9,7 @@
 6. `jQuery( ":checkbox" )`：equal to `[type="checkbox"]` and input:checkbox. for a better performance, use `[type="checkbox"]`
 7. 
 + ####  CSS ####
-1. `.addClass()`
+1. `.addClass()` (`removeClass()`用法与其一样)
 
     - `.addClass(className)`
     - `.addClass(function(Int index, String currentClassName){})`,function return的是要新加入的className。eg:ul下有三个li，第二个li有属性`class="red"`，li经如下addClass后，第二个li的class属性变为`class="red item-1"`，其他li的class属性不变。
@@ -20,3 +20,4 @@
             }
         });
         ```
+2. 
